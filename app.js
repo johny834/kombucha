@@ -64,10 +64,11 @@ function renderPage() {
   $('#lang').setAttribute('aria-label', T.langLabel);
   document.querySelectorAll('#lang span').forEach(e => e.toggleAttribute('data-on', e.lang === S.lang));
 
-  const E = T.effects, item = o => `<div><h3>${tidy(o.h)}</h3><p>${tidy(o.p)}</p>${o.src ? `<p class="source">${tidy(o.src)}</p>` : ''}</div>`;
-  $('#effects').innerHTML = intro(E) + `<div class="gi">${item(E.gi)}<div class="bars">
-    <div><span>${E.gi.a}</span><div class="bar" style="width:86%">86</div></div><div><span>${E.gi.b}</span><div class="bar hot" style="width:68%">68</div></div></div></div>
-    <div class="trio">${[E.glu, E.gut, E.sug].map(item).join('')}</div><div class="pair">${item(E.no)}${item(E.skip)}</div>`;
+  const E = T.effects, item = (o, h = 'h3') => `<div><${h}>${tidy(o.h)}</${h}><p>${tidy(o.p)}</p>${o.src ? `<p class="source">${tidy(o.src)}</p>` : ''}</div>`;
+  $('#effects').innerHTML = intro(E) + `<div class="gi">${item(E.sug)}<div class="bars">
+    <div><span>${E.sug.a}</span><div class="bar" style="width:100%">${tidy(E.sug.an)}</div></div><div><span>${E.sug.b}</span><div class="bar hot" style="width:54%">${tidy(E.sug.bn)}</div></div></div></div>
+    <div class="trio">${[E.soda, E.tummy, E.live].map(o => item(o)).join('')}</div>
+    <div class="studies"><h3>${tidy(E.stH)}</h3><p>${tidy(E.stP)}</p><div class="trio">${[E.gi, E.glu, E.gut].map(o => item(o, 'h4')).join('')}</div></div><div class="pair">${item(E.no)}${item(E.skip)}</div>`;
 
   const H = T.history;
   $('#history').innerHTML = intro(H) + `<ol class="time">${H.items.map(([w, k, h, p]) => `<li class="${k}"><span class="when">${tidy(w)}</span> <span class="kind">${H[k]}</span><h3>${tidy(h)}</h3><p>${tidy(p)}</p></li>`).join('')}</ol>`;

@@ -1,13 +1,13 @@
 /* All copy lives here. cs and en must keep the same keys. */
 const CONTENT = {
 cs: {
-  title: 'Kombucha doma',
+  title: 'kombucha.',
   desc: 'Návod na domácí kombuchu krok za krokem. Recept se přepočítá na tvoji sklenici a začít můžeš i bez houby, s lahví nepasterizované kombuchy z obchodu.',
-  nav: { effects: 'Účinky', history: 'Historie', facts: 'Víš, že…', brew: 'Návod', help: 'Pomoc' },
+  nav: { effects: 'Proč ji pít', history: 'Historie', facts: 'Víš, že…', brew: 'Návod', help: 'Pomoc' },
   langLabel: 'Switch to English',
   hero: {
     h: 'Proměň sladký čaj v kombuchu.',
-    p: 'Potřebuješ čaj, cukr, sklenici a trochu živé kultury. Houbu kupovat nemusíš. Naroste ti z lahve nepasterizované kombuchy z obchodu, jen si poprvé přidej deset dní až čtyři týdny.',
+    p: 'Perlivá, příjemně nakyslá a s mnohem menším množstvím cukru než kola. Stačí čaj, cukr, sklenice a živá kultura. Houbu kupovat nemusíš. Naroste ti z lahve nepasterizované kombuchy z obchodu, jen si poprvé přidej deset dní až čtyři týdny.',
     cta: 'Sestavit můj recept', resume: 'Pokračovat, den {d}', slider: 'Den kvašení', day: 'Den {d}',
     sweet: 'Sladkost', sour: 'Kyselost', note: 'Orientační průběh při 24 °C. V chladnější kuchyni to trvá déle.',
     phases: [
@@ -21,12 +21,16 @@ cs: {
     ]
   },
   effects: {
-    h: 'Co o kombuše říkají studie',
-    p: 'Studií na lidech je zatím málo a jsou malé. Tady jsou ty, které stojí za pozornost, i s tím, kolik lidí se jich účastnilo.',
-    gi: { h: 'O 18 bodů nižší glykemický index', p: 'Jedenáct zdravých dospělých jedlo stejné jídlo s vysokým glykemickým indexem. S perlivou vodou vyšel index 86, s nepasterizovanou kombuchou 68. To je posun z vysokého pásma do středního.', a: 'Jídlo a perlivá voda', b: 'Jídlo a kombucha', src: 'Atkinson a kol., 2023. 11 lidí, náhodné pořadí nápojů.' },
+    h: 'Proč pít kombuchu',
+    p: 'Osvěží jako limonáda, chutná svěže a nakysle a cukru má mnohem míň než kola. A uvaříš si ji doma.',
+    sug: { h: 'O víc než 40 % méně cukru než kola', p: 'Máš chuť na něco perlivého, ale kola je na tebe moc sladká? Náš recept začíná na 5,7 g cukru na 100 ml a během kvašení ho ubývá. Čím déle kvasí, tím je kombucha méně sladká, takže si chuť doladíš podle sebe.', a: 'Kola', b: 'Domácí kombucha', an: '10,6 g', bn: '5,7 g', src: 'Gramy cukru na 100 ml. Kombucha je spočítaná z našeho receptu před začátkem kvašení.' },
+    soda: { h: 'Limonáda, kterou udělá příroda', p: 'Čaj, voda, cukr a živá kultura. Bublinky vzniknou samy při kvašení v lahvi a chuť dodá skutečné ovoce, bylinky nebo zázvor. Přesně víš, co piješ.' },
+    tummy: { h: 'Příjemná po jídle', p: 'Lehce kyselá, perlivá a svěží. Hodí se k těžšímu jídlu a lidé ji často pijí právě proto, že jim dělá dobře na žaludek. Každému sedne jinak, tak začni malou sklenkou.' },
+    live: { h: 'Živý nápoj z čaje', p: 'Domácí kombucha se nepasterizuje, takže v ní zůstávají živé bakterie a kvasinky. K tomu má organické kyseliny z kvašení a polyfenoly z čaje.' },
+    stH: 'Co zatím ukázaly studie', stP: 'Výzkum na lidech je na začátku a studie jsou malé. Tyhle tři stojí za pozornost.',
+    gi: { h: 'O 18 bodů nižší glykemický index', p: 'Jedenáct zdravých dospělých jedlo stejné jídlo s vysokým glykemickým indexem. S perlivou vodou vyšel index 86, s nepasterizovanou kombuchou 68. To je posun z vysokého pásma do středního.', src: 'Atkinson a kol., 2023. 11 lidí, náhodné pořadí nápojů.' },
     glu: { h: 'Cukrovka 2. typu: slibný pilotní pokus', p: 'Po čtyřech týdnech s 240 ml denně klesl průměrný cukr nalačno z 9,1 na 6,4 mmol/l. U placeba klesl z 9,0 na 7,8, což autoři nepovažují za průkazné. Byl to malý pilotní pokus, takže léky kombuchou nenahrazuj.', src: 'Mendelson a kol., 2023. 12 lidí.' },
     gut: { h: 'Malá, ale měřitelná změna ve střevech', p: 'Po čtyřech týdnech přibylo ve střevech lidí, kteří pili kombuchu, několik druhů bakterií tvořících mastné kyseliny s krátkým řetězcem. Ukazatele zánětu se nezměnily.', src: 'Ecklu-Mensah a kol., 2024. 24 lidí, studii zaplatil výrobce kombuchy.' },
-    sug: { h: 'O víc než 40 % méně cukru než kola', p: 'Náš recept má na začátku asi 5,7 g cukru na 100 ml a část z něj kultura sní. Kola mívá kolem 10 až 11 g.', src: 'Spočítáno z receptu na této stránce.' },
     no: { h: 'Kde důkazy chybí', p: 'Nečistí tělo od toxinů a neléčí rakovinu. Přehled z roku 2019 prošel 310 článků a našel mezi nimi jedinou studii na lidech. Od té doby jich přibylo jen pár.' },
     skip: { h: 'Kdo by ji pít neměl', p: 'Těhotné a kojící ženy, lidé s oslabenou imunitou a kdo má sklony k překyselení organismu. Domácí kombucha obsahuje i trochu alkoholu, takže není pro děti ani pro toho, kdo alkohol nesmí. Pokud bereš léky nebo se s něčím léčíš, zeptej se lékaře. Všichni ostatní ať začnou sklenkou kolem 120 ml denně.' }
   },
@@ -122,13 +126,13 @@ cs: {
 },
 
 en: {
-  title: 'Kombucha at home',
+  title: 'kombucha.',
   desc: 'A step-by-step guide to homemade kombucha. The recipe adjusts to your jar, and you can start without a SCOBY, from a bottle of unpasteurised shop kombucha.',
-  nav: { effects: 'Benefits', history: 'History', facts: 'Did you know?', brew: 'Guide', help: 'Help' },
+  nav: { effects: 'Why drink it', history: 'History', facts: 'Did you know?', brew: 'Guide', help: 'Help' },
   langLabel: 'Přepnout do češtiny',
   hero: {
     h: 'Turn sweet tea into kombucha.',
-    p: 'You need tea, sugar, a jar and a little live culture. You don’t have to buy a SCOBY, the rubbery culture kombucha is brewed with. It will grow from a bottle of unpasteurised shop kombucha if you allow an extra ten days to four weeks the first time.',
+    p: 'Fizzy, pleasantly tart and far lower in sugar than cola. All it takes is tea, sugar, a jar and a live culture. You don’t have to buy a SCOBY, the rubbery culture kombucha is brewed with. It will grow from a bottle of unpasteurised shop kombucha if you allow an extra ten days to four weeks the first time.',
     cta: 'Build my recipe', resume: 'Continue, day {d}', slider: 'Day of fermentation', day: 'Day {d}',
     sweet: 'Sweetness', sour: 'Acidity', note: 'A rough guide at 24 °C. A cooler kitchen takes longer.',
     phases: [
@@ -142,12 +146,16 @@ en: {
     ]
   },
   effects: {
-    h: 'What the studies say',
-    p: 'There are few human studies so far, and they are small. These are the ones worth knowing, with the number of people who took part.',
-    gi: { h: '18 points lower on the glycaemic index', p: 'Eleven healthy adults ate the same high-GI meal. With soda water it scored a glycaemic index of 86, with unpasteurised kombucha 68. That moves it from the high band to the medium one.', a: 'Meal and soda water', b: 'Meal and kombucha', src: 'Atkinson et al., 2023. 11 people, drinks in random order.' },
+    h: 'Why drink kombucha',
+    p: 'It refreshes like a soft drink, tastes bright and tart, and has far less sugar than cola. And you can brew it at home.',
+    sug: { h: 'Over 40% less sugar than cola', p: 'Fancy something fizzy but find cola too sweet? Our recipe starts at 5.7 g of sugar per 100 ml, and that drops as it ferments. The longer it ferments, the less sweet it gets, so you can stop when it suits your taste.', a: 'Cola', b: 'Homemade kombucha', an: '10.6 g', bn: '5.7 g', src: 'Grams of sugar per 100 ml. Kombucha is calculated from our recipe before fermentation starts.' },
+    soda: { h: 'A soft drink made by nature', p: 'Tea, water, sugar and a live culture. The bubbles form on their own as it ferments in the bottle, and the flavour comes from real fruit, herbs or ginger. You know exactly what you’re drinking.' },
+    tummy: { h: 'Good after a meal', p: 'Lightly sour, fizzy and fresh. It goes well with heavier food, and people often drink it because it feels good on their stomach. It suits everyone differently, so start with a small glass.' },
+    live: { h: 'A living drink made from tea', p: 'Homemade kombucha isn’t pasteurised, so its live bacteria and yeasts stay in the drink. It also has organic acids from fermentation and polyphenols from tea.' },
+    stH: 'What studies have shown so far', stP: 'Research in people is just beginning and the studies are small. These three are worth knowing.',
+    gi: { h: '18 points lower on the glycaemic index', p: 'Eleven healthy adults ate the same high-GI meal. With soda water it scored a glycaemic index of 86, with unpasteurised kombucha 68. That moves it from the high band to the medium one.', src: 'Atkinson et al., 2023. 11 people, drinks in random order.' },
     glu: { h: 'Type 2 diabetes: a promising pilot', p: 'After four weeks of 240 ml a day, average fasting glucose fell from 9.1 to 6.4 mmol/l. On placebo it went from 9.0 to 7.8, which was not statistically significant. It was a small pilot, so don’t swap medication for kombucha.', src: 'Mendelson et al., 2023. 12 people.' },
     gut: { h: 'A small, measurable shift in the gut', p: 'After four weeks, kombucha drinkers had more of several gut bacteria that make short-chain fatty acids. Markers of inflammation did not change.', src: 'Ecklu-Mensah et al., 2024. 24 people, funded by a kombucha maker.' },
-    sug: { h: 'Over 40% less sugar than cola', p: 'Our recipe starts at about 5.7 g of sugar per 100 ml, and the culture eats part of that. Cola usually has around 10 to 11 g.', src: 'Calculated from the recipe on this page.' },
     no: { h: 'Where the evidence runs out', p: 'It doesn’t flush out toxins and it doesn’t cure cancer. A 2019 review went through 310 articles and found a single human study. Only a handful have been added since.' },
     skip: { h: 'Who shouldn’t drink it', p: 'Anyone pregnant or breastfeeding, people with a weakened immune system, and those prone to acidosis. Home-brewed kombucha also contains some alcohol, so it isn’t for children or anyone avoiding alcohol. If you take medication or have a health condition, ask your doctor. Everyone else can start with a glass of about 120 ml a day.' }
   },
@@ -251,6 +259,7 @@ const SOURCES = [
     ['University of Maine Extension', 'https://extension.umaine.edu/food-health/resource/national-center-for-home-food-preservation-kombucha-recipe'],
     ['Michigan State University Extension', 'https://www.canr.msu.edu/news/food-safety-aspects-of-kombucha'],
     ['American Homebrewers Association', 'https://homebrewersassociation.org/homebrew-recipe/basic-kombucha/'],
+    ['Coca-Cola (sugar)', 'https://www.coca-cola.com/ng/en/about-us/faq/how-much-sugar-is-in-cocacola-original-taste'],
     ['Healthline', 'https://www.healthline.com/nutrition/kombucha-scoby'],
     ['LifebyMikeG (video)', 'https://www.youtube.com/watch?v=lq-yNxMB8Do'],
     ['Oppio Kombucha Kit PRO', '']
@@ -260,6 +269,7 @@ const SOURCES = [
     ['Mendelson 2023', 'https://www.frontiersin.org/articles/10.3389/fnut.2023.1190248/full'],
     ['Ecklu-Mensah 2024', 'https://escholarship.org/uc/item/3bc9455b'],
     ['Kapp & Sumner 2019', 'https://pubmed.ncbi.nlm.nih.gov/30527803/'],
+    ['Kombucha review (PMC)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8532973'],
     ['Harrison & Curtin 2021', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8156240'],
     ['Frontiers in Microbiology 2021', 'https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.725379/pdf'],
     ['Journal of Food Protection 2021', 'https://pubmed.ncbi.nlm.nih.gov/34143179/']

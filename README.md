@@ -1,4 +1,4 @@
-# Kombucha doma / Kombucha at home
+# kombucha.
 
 Interaktivní dvojjazyčný návod na domácí kombuchu. Statická stránka bez buildu a bez závislostí.
 
