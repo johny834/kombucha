@@ -3,6 +3,15 @@
 <head>
 <meta charset="utf-8">
 <title>kombucha.</title>
+<script>
+/* a refresh starts at the top; shared #links and the back button keep working */
+if ('scrollRestoration' in history) {
+  history.scrollRestoration = 'manual';
+  addEventListener('load', () => setTimeout(() => { history.scrollRestoration = 'auto'; }, 300));
+  addEventListener('pagehide', () => { history.scrollRestoration = 'manual'; });
+}
+if (location.hash && performance.getEntriesByType('navigation')[0]?.type === 'reload') history.replaceState(null, '', location.pathname + location.search);
+</script>
 <meta name="claude:search" content="Interactive bilingual (Czech and English) guide to brewing kombucha at home. Choose a shop bottle or a SCOBY, set the jar size, tick off a shopping list and follow illustrated steps with a jar that changes day by day. Also covers benefits, history, facts and troubleshooting. Green tea colours with a raspberry accent. Recipe calculator, fermentation tracker.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Návod na domácí kombuchu krok za krokem. Recept se přepočítá na tvoji sklenici a začít můžeš i bez houby, s lahví nepasterizované kombuchy z obchodu.">
