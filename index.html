@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<title>Kombucha doma</title>
+<meta name="claude:search" content="Interactive bilingual (Czech and English) guide to brewing kombucha at home. Choose a shop bottle or a SCOBY, set the jar size, tick off a shopping list and follow illustrated steps with a jar that changes day by day. Also covers benefits, history, facts and troubleshooting. Green tea colours with a raspberry accent. Recipe calculator, fermentation tracker.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interaktivní návod na domácí kombuchu. Začít můžeš s houbou, nebo jen s lahví nepasterizované kombuchy z obchodu.">
+<meta name="theme-color" content="#E7EACB">
+<meta property="og:title" content="Kombucha doma">
+<meta property="og:description" content="Interaktivní návod na domácí kombuchu, i bez koupené houby.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#top"><img src="favicon.svg" alt="" width="30" height="30"><span data-t="title">Kombucha doma</span></a>
+  <nav id="nav"></nav>
+  <button id="lang" class="lang" type="button"><span lang="cs">CZ</span><span lang="en">EN</span></button>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="hero-in">
+      <div class="hero-text">
+        <h1 data-t="hero.h">Kombucha je čaj, který necháš týden na pokoji.</h1>
+        <p class="lead" data-t="hero.p"></p>
+        <a class="btn" id="cta" href="#brew"></a>
+      </div>
+      <div class="hero-jar" id="heroJar"></div>
+      <div class="dial" id="dial"></div>
+    </div>
+    <div class="shelf"></div>
+  </section>
+  <section id="effects" class="band deep"></section>
+  <section id="history" class="band"></section>
+  <section id="facts" class="band leaf"></section>
+  <section id="brew" class="band"></section>
+  <section id="help" class="band pale"></section>
+  <footer id="src" class="band deep"></footer>
+</main>
+<noscript><p style="padding:20px">Stránka potřebuje JavaScript. This page needs JavaScript.</p></noscript>
+<script src="content.js"></script>
+<script src="drawings.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
