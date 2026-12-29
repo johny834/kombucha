@@ -108,17 +108,16 @@ cs: {
     ]
   },
   src: {
-    h: 'Z čeho vycházíme',
-    p: 'Základem byl tištěný manuál k sadě Oppio Kombucha Kit PRO a video youtubera LifebyMikeG, ze kterého je i tip s lahví z obchodu. Obojí jsme porovnali s doporučeními amerických univerzit a s dalšími recepty. V něčem radíme jinak:',
-    diff: [
-      ['Méně čaje, delší louhování.', 'Manuál louhuje 20 g čaje v 70 °C jen 3 minuty. Většina receptů bere 5 až 8 g na litr a 10 až 15 minut, tak to děláme i my.'],
-      ['Méně cukru na rozběh.', 'Video dává do dvou hrnků čaje půl hrnku cukru. Jiné návody si vystačí s lžící až dvěma na hrnek a s větším podílem hotové kombuchy, takže směs je od začátku kyselejší.'],
-      ['Bio není podmínka.', 'Video ho má za nutnost. Ostatní návody chtějí hlavně nepasterizovanou kombuchu bez příchuti.'],
-      ['Teplejší druhé kvašení.', 'Manuál posílá lahve na chladnější místo. Většina zdrojů radí pokojovou teplotu a do lednice až potom.'],
-      ['Alkohol není jen stopový.', 'Měření ukazují, že i kupovaná kombucha mívá přes 1 %.'],
-      ['Houba není podmínka.', 'Kultura žije i v tekutině. V laboratoři narostla nová blána jen z hotové kombuchy a sladkého čaje.']
+    h: 'Metodika a zdroje',
+    p: 'Recept vychází z ověřených postupů pro domácí kvašení, z doporučení univerzit k bezpečnosti potravin a z publikovaných studií.',
+    notes: [
+      ['Čaj', '8 g na litr a 10 minut louhování. Běžné recepty používají 5 až 8 g na litr.'],
+      ['Startér', 'Zhruba 14 % objemu. Čaj tak hned zkyselí, což brání růstu plísní.'],
+      ['Teplota', 'První kvašení při 22 až 27 °C, druhé při pokojové teplotě. Potom do lednice.'],
+      ['Bezpečnost', 'Hotová kombucha má mít pH mezi 2,5 a 4,2. Kvasí se ve skle, stáčí se do tlakových lahví.']
     ],
-    listH: 'Zdroje', foot: 'Stránka nenahrazuje radu lékaře. Barvy vycházejí ze vzorníku Pantone TCX: Eden, Green Tea, Sylvan Green, Black Coffee a Raspberry.'
+    groups: ['Příprava a bezpečnost', 'Výzkum', 'Historie a zajímavosti'],
+    foot: 'Obsah má informativní charakter a nenahrazuje radu lékaře.'
   }
 },
 
@@ -230,41 +229,46 @@ en: {
     ]
   },
   src: {
-    h: 'What this is based on',
-    p: 'We started from the printed manual of the Oppio Kombucha Kit PRO and a video by LifebyMikeG, which is also where the shop-bottle tip comes from. We compared both with US university extension advice and other recipes. In a few places we suggest something different:',
-    diff: [
-      ['Less tea, steeped longer.', 'The manual steeps 20 g at 70 °C for just 3 minutes. Most recipes use 5 to 8 g per litre for 10 to 15 minutes, so we do too.'],
-      ['Less sugar to wake the culture.', 'The video puts half a cup of sugar in two cups of tea. Other guides manage with one or two tablespoons per cup and a larger share of finished kombucha, so the mix is more acidic from the start.'],
-      ['Organic is optional.', 'The video treats it as a must. Other guides mainly ask for unpasteurised and unflavoured.'],
-      ['A warmer second fermentation.', 'The manual sends bottles somewhere cooler. Most sources say room temperature first, fridge after.'],
-      ['Alcohol isn’t just a trace.', 'Measurements show that even shop kombucha can exceed 1%.'],
-      ['The SCOBY is optional.', 'The culture lives in the liquid too. In the lab, a new film grew from nothing but finished kombucha and sweet tea.']
+    h: 'Method and sources',
+    p: 'The recipe draws on established home-brewing practice, university food safety guidance and published research.',
+    notes: [
+      ['Tea', '8 g per litre, steeped for 10 minutes. Common recipes use 5 to 8 g per litre.'],
+      ['Starter', 'About 14% of the volume. It acidifies the tea straight away, which keeps mould from growing.'],
+      ['Temperature', 'First fermentation at 22 to 27 °C, second at room temperature. Then into the fridge.'],
+      ['Safety', 'Finished kombucha should have a pH between 2.5 and 4.2. Ferment in glass and bottle in pressure-rated bottles.']
     ],
-    listH: 'Sources', foot: 'This page doesn’t replace medical advice. Colours are based on Pantone TCX: Eden, Green Tea, Sylvan Green, Black Coffee and Raspberry.'
+    groups: ['Brewing and safety', 'Research', 'History and facts'],
+    foot: 'For information only. This page does not replace medical advice.'
   }
 }
 };
 
-/* [label, url] */
+/* Three groups, in the order of src.groups: [label, url] */
 const SOURCES = [
-  ['LifebyMikeG: Brewing 10 Bottles of Kombucha for the Price of One?', 'https://www.youtube.com/watch?v=lq-yNxMB8Do'],
-  ['Oppio Kombucha Kit PRO, tištěný manuál / printed manual', ''],
-  ['Virginia Tech Extension: Kombucha, FST-297', 'https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-297/FST-297.html'],
-  ['University of Georgia Extension: What’s the Word on Homemade Kombucha?', 'https://fieldreport.caes.uga.edu/publications/C1312/whats-the-word-on-homemade-kombucha/'],
-  ['University of Maine: NCHFP Kombucha Recipe', 'https://extension.umaine.edu/food-health/resource/national-center-for-home-food-preservation-kombucha-recipe'],
-  ['Michigan State University: Food safety aspects of kombucha', 'https://www.canr.msu.edu/news/food-safety-aspects-of-kombucha'],
-  ['American Homebrewers Association: Basic Kombucha', 'https://homebrewersassociation.org/homebrew-recipe/basic-kombucha/'],
-  ['Healthline: Kombucha SCOBY', 'https://www.healthline.com/nutrition/kombucha-scoby'],
-  ['Atkinson 2023, Frontiers in Nutrition', 'https://www.frontiersin.org/articles/10.3389/fnut.2023.1036717/full'],
-  ['Mendelson 2023, Frontiers in Nutrition', 'https://www.frontiersin.org/articles/10.3389/fnut.2023.1190248/full'],
-  ['Ecklu-Mensah 2024, Scientific Reports', 'https://escholarship.org/uc/item/3bc9455b'],
-  ['Kapp & Sumner 2019, Annals of Epidemiology', 'https://pubmed.ncbi.nlm.nih.gov/30527803/'],
-  ['Frontiers in Microbiology 2021: kombucha biofilm', 'https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.725379/pdf'],
-  ['103 SCOBY (PMC)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8156240'],
-  ['Smithsonian Folklife: The Cloudy Origins of Kombucha', 'https://folklife.si.edu/magazine/cloudy-origins-of-kombucha'],
-  ['Merriam-Webster: kombucha', 'https://www.merriam-webster.com/dictionary/kombucha'],
-  ['Reflex: Kombucha je zpátky', 'https://www.reflex.cz/clanek/jidlo-a-piti/84522/kombucha-je-zpatky-tajemna-houba-co-neni-houba-a-je-skvela-na-kocovinu.html'],
-  ['ESA: Kombucha, ally for Moon and Mars', 'https://esa.int/Science_Exploration/Human_and_Robotic_Exploration/Kombucha_Ally_for_Moon_and_Mars'],
-  ['CU Boulder: Kombucha chic', 'https://www.colorado.edu/today/2023/05/04/kombucha-chic-how-one-student-uses-microbes-and-time-grow-her-own-clothes'],
-  ['Ethanol Concentration of Kombucha Teas in British Columbia, 2021', 'https://pubmed.ncbi.nlm.nih.gov/34143179/']
+  [
+    ['Virginia Tech Extension', 'https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/FST/FST-297/FST-297.html'],
+    ['University of Georgia Extension', 'https://fieldreport.caes.uga.edu/publications/C1312/whats-the-word-on-homemade-kombucha/'],
+    ['University of Maine Extension', 'https://extension.umaine.edu/food-health/resource/national-center-for-home-food-preservation-kombucha-recipe'],
+    ['Michigan State University Extension', 'https://www.canr.msu.edu/news/food-safety-aspects-of-kombucha'],
+    ['American Homebrewers Association', 'https://homebrewersassociation.org/homebrew-recipe/basic-kombucha/'],
+    ['Healthline', 'https://www.healthline.com/nutrition/kombucha-scoby'],
+    ['LifebyMikeG (video)', 'https://www.youtube.com/watch?v=lq-yNxMB8Do'],
+    ['Oppio Kombucha Kit PRO', '']
+  ],
+  [
+    ['Atkinson 2023', 'https://www.frontiersin.org/articles/10.3389/fnut.2023.1036717/full'],
+    ['Mendelson 2023', 'https://www.frontiersin.org/articles/10.3389/fnut.2023.1190248/full'],
+    ['Ecklu-Mensah 2024', 'https://escholarship.org/uc/item/3bc9455b'],
+    ['Kapp & Sumner 2019', 'https://pubmed.ncbi.nlm.nih.gov/30527803/'],
+    ['Harrison & Curtin 2021', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8156240'],
+    ['Frontiers in Microbiology 2021', 'https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2021.725379/pdf'],
+    ['Journal of Food Protection 2021', 'https://pubmed.ncbi.nlm.nih.gov/34143179/']
+  ],
+  [
+    ['Smithsonian Folklife', 'https://folklife.si.edu/magazine/cloudy-origins-of-kombucha'],
+    ['Merriam-Webster', 'https://www.merriam-webster.com/dictionary/kombucha'],
+    ['Reflex', 'https://www.reflex.cz/clanek/jidlo-a-piti/84522/kombucha-je-zpatky-tajemna-houba-co-neni-houba-a-je-skvela-na-kocovinu.html'],
+    ['ESA', 'https://esa.int/Science_Exploration/Human_and_Robotic_Exploration/Kombucha_Ally_for_Moon_and_Mars'],
+    ['CU Boulder', 'https://www.colorado.edu/today/2023/05/04/kombucha-chic-how-one-student-uses-microbes-and-time-grow-her-own-clothes']
+  ]
 ];

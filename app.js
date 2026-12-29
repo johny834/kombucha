@@ -74,8 +74,11 @@ function renderPage() {
   $('#facts').innerHTML = intro(T.facts) + `<div class="facts">${T.facts.items.map(([k, h, p]) => `<article>${factArt(k)}<h3>${tidy(h)}</h3><p>${tidy(p)}</p></article>`).join('')}</div>`;
 
   const R = T.src;
-  $('#src').innerHTML = `<div class="srcs"><div><h2>${tidy(R.h)}</h2><p>${tidy(R.p)}</p><dl>${R.diff.map(([a, b]) => `<dt>${a}</dt><dd>${tidy(b)}</dd>`).join('')}</dl></div>
-    <div><h3>${R.listH}</h3><ul>${SOURCES.map(([a, u]) => u ? `<li><a href="${u}" target="_blank" rel="noopener">${a}</a></li>` : `<li><span>${a}</span></li>`).join('')}</ul></div></div><p class="end">${tidy(R.foot)}</p>`;
+  const esc = s => s.replace(/&/g, '&amp;');
+  $('#src').innerHTML = `<h2>${tidy(R.h)}</h2><p class="src-lead">${tidy(R.p)}</p>
+    <dl class="notes">${R.notes.map(([k, v]) => `<div><dt>${k}</dt><dd>${tidy(v)}</dd></div>`).join('')}</dl>
+    <div class="srcs">${SOURCES.map((g, i) => `<div><b>${tidy(R.groups[i])}</b><p>${g.map(([n, u]) => u ? `<a href="${u}" target="_blank" rel="noopener">${esc(n)}</a>` : `<span>${n}</span>`).join('')}</p></div>`).join('')}</div>
+    <p class="end">${tidy(R.foot)}</p>`;
 
   $('#brew').innerHTML = intro(T.brew) + `<div id="setup"></div><div id="need" class="need"></div><div class="steps" id="steps"></div>`;
   $('#help').innerHTML = intro(T.help) + `<div class="doc"><div class="doc-list"></div><div class="doc-out" aria-live="polite"></div></div>`;
