@@ -150,7 +150,7 @@ legend{padding:0;font-weight:700;margin-bottom:10px}
 .tip p{margin-top:12px;font-weight:600}
 
 /* brew: steps */
-.steps{background:var(--brew);border-radius:30px;padding:clamp(16px,3vw,40px);scroll-margin-top:80px}
+.steps{background:var(--brew);border-radius:30px;padding:clamp(16px,3vw,40px)}
 .rail{display:flex;gap:6px;overflow-x:auto;margin:0 0 clamp(18px,3vw,34px);padding:4px;list-style:none;scrollbar-width:none}
 .rail::-webkit-scrollbar{display:none}
 .rail li{flex:1 0 auto}
@@ -228,7 +228,6 @@ footer h2{font-size:clamp(1.5rem,2.6vw,2rem)}
   nav a{flex:none;padding-inline:9px}
   nav{gap:0}
   html{scroll-padding-top:112px}
-  .steps{scroll-margin-top:112px}
   .facts,.trio,.notes{grid-template-columns:1fr 1fr}
   .flav{grid-template-columns:1fr 1fr}
 }
@@ -240,12 +239,14 @@ footer h2{font-size:clamp(1.5rem,2.6vw,2rem)}
   .shelf{height:290px}
   .phase{min-height:4.7em}
   .lead{font-size:1.06rem;margin:16px 0 20px}
-  .gi,.pair,.paths,.stage,.doc,.need,.aside,.trio{grid-template-columns:minmax(0,1fr)}
+  .gi,.pair,.paths,.doc,.need,.aside,.trio{grid-template-columns:minmax(0,1fr)}
   .facts{grid-template-columns:minmax(0,1fr)}
   .facts li,.facts article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 18px}
   .facts svg{width:84px;grid-row:1/3}
   .bar{height:60px;font-size:2rem}
-  .stage-pic{max-width:210px}
+  .stage{display:block}
+  .stage-pic{float:right;width:92px;margin:0 0 10px 14px}
+  .stage ol{clear:both;margin-top:14px}
   .steps{margin-inline:-6px;border-radius:24px}
   .seg label{padding:0 15px}
   .notes{grid-template-columns:1fr 1fr}

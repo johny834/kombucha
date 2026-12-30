@@ -155,7 +155,7 @@ function renderSteps(focus) {
   extra(k, s);
   const rail = $('.rail'), cur = $('.rail [aria-current]');
   rail.scrollLeft = cur.offsetLeft - rail.offsetLeft - (rail.clientWidth - cur.offsetWidth) / 2;
-  if (focus) { $('#steps').scrollIntoView(); $('#steps h3').focus({ preventScroll: true }); }
+  if (focus) { $('#steps').scrollIntoView({ behavior: 'instant' }); $('#steps h3').focus({ preventScroll: true }); }
 }
 function extra(k, s) {
   const x = $('#steps .extra'), B = T.brew;
